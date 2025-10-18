@@ -1,0 +1,7 @@
+.venv/
+ComfyUI/
+models/
+input/
+output/
+.installed
+.updated
